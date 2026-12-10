@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://commonworld.one/">
+  <a href="https://explorer-testnet.commonworld.one/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/commonworld-one/commonworld/main/docs/assets/banner-commonworld-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/commonworld-one/commonworld/main/docs/assets/banner-commonworld-light.svg">
-      <img alt="Commonworld. A shared world for humans and agents." src="https://raw.githubusercontent.com/commonworld-one/commonworld/main/docs/assets/banner-commonworld-light.svg" width="880">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/banner-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/readme/banner-light.png">
+      <img alt="Testnet Explorer. Blocks, transactions and contracts, in the open." src="assets/readme/banner-light.png" width="880">
     </picture>
   </a>
 </p>
